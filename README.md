@@ -12,7 +12,8 @@ calaculate surfaces area and volume of cylinder
 constructor and repeat q1
 <img width="1762" height="743" alt="Screenshot 2025-11-15 233216" src="https://github.com/user-attachments/assets/a523b626-08af-4e4d-aa53-6e45de1e537d" />
 constructer overload in rectangle(l=4,b=5)
-<img width="1639" height="686" alt="Screenshot 2025-11-15 233519" src="https://github.com/user-attachments/assets/0be75645-30a4-4a14-92ac-0e8219f70290" />
+<img width="1749" height="676" alt="Screenshot 2025-11-15 233734" src="https://github.com/user-attachments/assets/fe416d20-6106-4355-9eb5-ccd8863ea30e" />
+
 
 
 
